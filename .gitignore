@@ -1,0 +1,18 @@
+# Hugo
+frontend/public
+frontend/resources
+frontend/.hugo_build.lock
+
+# Python
+backend/__pycache__
+backend/*.pyc
+backend/venv
+backend/.pytest_cache
+
+# Terraform
+infra/.terraform
+infra/*.tfstate
+infra/*.tfstate.backup
+
+# OS
+.DS_Store
