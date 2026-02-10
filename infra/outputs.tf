@@ -5,5 +5,10 @@ output "bucket_url" {
 
 output "website_url" {
   description = "URL of the static website"
-  value       = "https://storage.googleapis.com/${var.bucket_name}/index.html"
+  value       = "https://${var.domain_name}"
+}
+
+output "load_balancer_ip" {
+  description = "The global static IP of the load balancer. Point your DNS 'A' record here."
+  value       = google_compute_global_address.website_ip.address
 }

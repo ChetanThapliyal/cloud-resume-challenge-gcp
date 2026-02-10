@@ -1,0 +1,4 @@
+project_id  = "your-project-id"
+region      = "asia-south2"
+bucket_name = "your-unique-bucket-name"
+domain_name = "your-domain.com"
